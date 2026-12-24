@@ -1,6 +1,5 @@
 #include<iostream>
 using namespace std;
-
 class Demo
 {
     public:
@@ -8,7 +7,6 @@ class Demo
     char ans2;
     char ans3;
     int score;
-    
     Demo(char ch1,char ch2,char ch3)
     {
         ans1 = ch1;
@@ -17,7 +15,7 @@ class Demo
     }
    void checkScore()
     {
-        score = 0;
+        score = 0; 
         
         if((ans1 == 'b')||(ans1 == 'B'))
         {
@@ -45,7 +43,6 @@ class Demo
         {
             score = score;
         }
-        
         if(score == 30)
         {
             cout<<"Winner! You are a Genius!"<<endl;
@@ -54,15 +51,9 @@ class Demo
         {
             cout<<"Your Final Score IS:"<<score<<endl;
             cout<<"Good Try! Keep Practicing."<<endl;
-            
         }
-        
-        
     }
-    
-};
-    
-
+    };
 int main()
 {
     char out1 = 'a';
@@ -80,10 +71,6 @@ int main()
     
     Demo obj1(out1,out2,out3);
     obj1.checkScore();
-    
-    
-    
-    
     
     return 0;
 }
